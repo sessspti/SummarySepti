@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Summary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="sep">
+
+    <div class="header">
+        <h1>SEPTIANA PUTRI</h1>
+        <!-- <h2>3A PSTI</h2> -->
+    </div>
+
+    <div class="satu">
+        <h1>The following is a brief summary of Version Control System </h1>
+    </div>
+
+    <div class="container">
+        <div class="teks">
+            <p>Version Control System, disebut juga revision control system atau source code
+                management adalah sistem yang mengelola perubahan dari sebuah dokumen
+                program computer, website dan kumpulan informasi lain. </p>
+
+            <div class="foto">
+                <img src="image/1.png">
+                <img src="image/2.png">
+                <img src="image/3.png">
+
+            </div>
+            <ul>
+                <li>Local Version Control System <br> Metode version-control yang digunakan oleh banyak orang adalah
+                    menyalin
+                    dokumen ke folder lain. Pendekatan ini sangat umum karena sangat
+                    sederhana, tetapi juga sangat rentan terjadi kesalahan. </li>
+                <li>Centralized Version Control System <br> Sistem ini memiliki sebuah server tunggal yang berisi
+                    seluruh versi dari dokumen, dan sejumlah orang yang mengunduh dokumen dari tersebut.</li>
+                <li>Distributed Version Control System (DVCS) <br>Dalam DVCS (seperti Git, Mercurial, atau Darcs), klien
+                    tidak hanya
+                    mengunduh salinan terbaru dari dokumen; melainkan, menyalin seluruh
+                    repositori, termasuk riwayat lengkapnya. </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="tiga">
+        <div class="empat">
+            <h1>Git</h1>
+            <img src="image/4.png">
+            <p>Git adalah distributed version control software system yang mampu menangani
+                perubahan dari source code atau data. Terdapat tiga keadaan utama terkait keberadaan file: </p>
+            <ul>
+                <li>Modified artinya berkas telah diubah namun belum men-commit-nya ke database</li>
+                <li>Staging artinya file yang diubah pada versi saat ini telah ditandai untuk direkam pada commit
+                    selanjutnya</li>
+                <li>committed artinya data telah secara aman disimpan di lokal database</li>
+            </ul>
+        </div>
+
+        <div class="empat">
+            <h1>Github</h1>
+            <img src="image/5.png">
+            <p>Github adalah sebuah platform yang memungkinkan developer untuk membuat, menyimpan, mengatur serta
+                membagikan kode yang dibuat. Github menggunakan git untuk menyediakan distributed version control dan
+                github sendiri menyediakan kontrol akses, tracking bug, software feature request, task management,
+                continues integration serta wikis untuk setiap proyeknya. </p>
+        </div>
+    </div>
+  
+    <div class="teks2"> <h1>Git memiliki beberapa perintah dasar diantaranya</h1></div>    
+   
+    <div class="lima">
+        <h2>Git Init</h2>
+        <p>membuat repository kosong yang baru atau mengubah folder yang telah ada menjadi sebuah git repository</p>
+        <h2>Git Add </h2>
+        <p>menambahkan dan mendata perubahan yang terjadi ke staging area, perubahan-perubahan yang sudah di-add inilah
+            yang nantinya direkam pada saat commit dilakukan.
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git add . ➔ untuk menandai seluruh perubahan yang terjadi pada repo <br> git add namafile.ekstensi
+                    ➔ untuk menandai file tertentu.</td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Status</h2>
+        <p>mengecek daftar perubahan yang terjadi, baik yang sudah ditandai artinya sudah ditambahkan ke staging area
+            melalui perintah git add ataupun yang belum</p>
+        <h2>Git Restore</h2>
+        <p>untuk menghapus perubahan yang telah dilakukan
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td>git restore . ➔ untuk menghapus seluruh perubahan yang telah dilakukan pada
+                    semua file yang dimodifikasi. <br> git restore namaFile.ekstensi ➔ untuk menghapus perubahan pada
+                    file tertentu <br> git restore –-staged . ➔menarik seluruh file dari staging area</td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Commit</h2>
+        <p>menyimpan seluruh perubahan yang ada pada staging
+            area.
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git commit -m “pesan commit” </td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Log</h2>
+        <p>menampilkan daftar commit yang telah dilakukan pada
+            repository.
+        </p>
+        <h2>Git Checkout </h2>
+        <p> beralih ke branch atau commit tertentu.
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git checkout namaBranch ➔ Untuk beralih ke branch tertentu <br>git checkout idCommit ➔ Untuk
+                    beralih ke commit tertentu</td>
+            </tr>
+        </table>
+
+        </p>
+        <h2>Git Branch</h2>
+        <p>Setiap repository setidaknya mempunyai sebuah cabang yang merupakan cabang
+            utama biasanya bernama main atau master, kita bisa membuat cabang
+            tambahan dari cabang utama ini untuk mengembangkan fitur baru, memperbaiki
+            bug, atau melakukan pekerjaan terpisah tanpa memengaruhi kode di cabang
+            utama.
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git branch -a ➔ untuk melihat branch yang ada pada repository <br>git branch namaBranch ➔ membuat
+                    branch baru</td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Merge</h2>
+        <p>untuk menggabungkan branch, dapat dilakukan dengan
+            perintah
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git merge namaBranch </td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Push</h2>
+        <p>untuk mengirim perubahan berupa commit yang dilakukan ke
+            remote repository. Sebelum bisa melakukan push, kita harus mengatur alamat
+            tujuan remote repository, cara untuk menambahkannya adalah
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git add remote origin https://github.com/username/name_repo.git <br> git push origin ➔ Setelah
+                    menambahkan alamat remote repository barulah push dapat dilakukan</td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Pull</h2>
+        <p>kebalikan daripada git push, fungsinya adalah untuk
+            mengambil perubahan dari remote repository dan biasanya digunakan untuk
+            menggabungkan perubahan dari remote repository ke dalam repository lokal.
+            Sebelum bisa melakukan pull, repository lokal harus telah terhubung dengan
+            remote repository-nya.
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git remote -v ➔ Untuk mengecek remote repository yang terhubung <br> git pull origin ➔ untuk
+                    melakukan pull </td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Fetch </h2>
+        <p>memiliki fungsi yang mirip dengan git pull namun perintah ini hanya
+            mengambil perubahan dari remote repository tanpa menggabungkannya
+            Sama halnya dengan push dan pull, sebelum bisa menggunakan perintah fetch,
+            kita harus terhubung terlebih dahulu dengan remote repository-nya. Berikut cara
+            menggunakan perintah fetch
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git fetch origin </td>
+            </tr>
+        </table>
+        </p>
+        <h2>Git Clone </h2>
+        <p>menyalin remote repository milik pribadi maupun milik
+            orang lain (selama repository yang dimaksud public) ke komputer yang
+            menjalankan perintah tersebut dan akan tersimpan secara lokal.
+        <table border="1" cellspacing="0" cellpadding="5" width="50%">
+            <tr>
+                <td> git clone alamatRepo </td>
+            </tr>
+        </table>
+        </p>
+
+    </div>
+
+        
+
+
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>

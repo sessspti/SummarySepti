@@ -1,0 +1,86 @@
+.sep {
+    background-color: #e7f4e9;
+    font-family: sans-serif, Arial, Helvetica, sans-serif;
+}
+
+.header {
+    background-color: #B6CEB4;
+    color: white;
+    text-align: center;
+    padding: 10px 100px;
+    font-size: 30px;
+}
+
+.satu {
+    background-color: #FFFDF6;
+    text-align: center;
+    padding: 10px 100px;
+    border-radius: 200px;
+    font-style: italic;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+}
+
+.teks {
+    font-size: 25px;
+}
+
+.foto img {
+    width: 350px;
+    border-radius: 10px;
+    background-color: #B6CEB4;
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 10px;
+    text-align: justify;
+    margin: 10px;
+    width: 700px;
+    font-size: 20px;
+
+}
+
+.tiga {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.empat {
+    background-color: #B6CEB4;
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 10px;
+    text-align: justify;
+    margin: 10px;
+    width: 700px;
+    font-size: 20px;
+
+}
+
+.empat img {
+    width: 400px;
+    height: 400px;
+    display: block;
+    margin: 0 auto 10px;
+    margin-bottom: 10px;
+
+}
+
+.teks2 {
+    text-align: center;
+    font-style: italic;
+}
+.lima {
+    background-color: #B6CEB4;
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 10px;
+    text-align: justify;
+     margin: 10px auto;
+    width: 70%;
+    font-size: 20px;
+}
